@@ -41,6 +41,14 @@
   figure video { width: 100%; height: auto; display: block; border: 1px solid var(--rule); background: #000; }
   figcaption { font-size: 13.5px; font-style: italic; color: var(--muted); margin-top: 6px; text-align: center; }
   .divider { text-align:center; color: var(--muted); letter-spacing: .6em; margin: 34px 0; }
+
+  .kicker { text-align:center; font-size: 12px; letter-spacing: .24em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+  .hero-rule { border-top: 3px solid var(--ink); border-bottom: 1px solid var(--ink); height: 4px; margin: 14px 0 18px; }
+  article.hero .date { text-align: center; }
+  article.hero h2 { text-align: center; font-size: clamp(30px, 6vw, 44px); }
+  article.hero .deck { text-align: center; font-size: 19px; font-style: italic; }
+  article.hero figure.hero-media video { border: 3px solid var(--ink); max-height: 78vh; object-fit: contain; }
+  article.hero figure.hero-media figcaption { font-size: 15px; }
   .footer { border-top: 3px solid var(--ink); margin-top: 10px; padding-top: 12px; text-align:center; font-style: italic; color: var(--muted); font-size: 15px; }
 </style>
 </head>
@@ -57,11 +65,13 @@
     <p>Welcome to Nikka's vacation chronicles. Everything here is reported from her point of view, published daily, or whenever she feels like it.</p>
   </div>
 
-  <article>
+  <article class="hero">
+    <p class="kicker">The Latest Edition</p>
     <p class="date">Thursday, December 31, 2026</p>
     <h2>The Daily Levy — New Year's Eve Edition</h2>
-    <p>The State of the Snout: New Year, New Fiscal Policy</p>
-    <figure>
+    <p class="deck">The State of the Snout: New Year, New Fiscal Policy</p>
+    <div class="hero-rule"></div>
+    <figure class="hero-media">
       <video controls preload="metadata" playsinline poster="photo-levy.jpg" src="video-levy.mp4"></video>
       <figcaption>The acting Secretary of Homeland Snoutcurity, collecting the levy.</figcaption>
     </figure>
